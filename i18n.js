@@ -17,7 +17,6 @@ window.translations = {
 
     /* --- INDEX --- */
     'hero.badge'      : 'Disponible pour alternance - Septembre 2026',
-    'hero.cv'         : 'Télécharger mon CV',
     'hero.projects'   : 'Voir mes projets',
     'hero.description': 'Actuellement en 4ème année du cycle ingénieur, je recherche activement une <strong>alternance</strong>. Ayant un vif intérêt pour les défis techniques en cybersécurité et réseaux, je suis déterminé à m\'investir pour contribuer à la sécurité de vos projets.',
     'typewriter.0'    : 'Étudiant Ingénieur en Informatique & Cybersécurité',
@@ -133,7 +132,6 @@ window.translations = {
     'contact.title'      : 'Me Contacter',
     'contact.sub'        : 'Je suis à votre disposition pour toute opportunité d\'alternance ou pour échanger sur mes projets et compétences.',
     'contact.info'       : 'Informations',
-    'contact.phone'      : 'Téléphone',
     'contact.location'   : 'Localisation',
     'contact.social'     : 'Réseaux Professionnels',
     'contact.social.sub' : 'Retrouvez-moi sur LinkedIn et consultez mes projets sur GitHub.',
@@ -150,7 +148,7 @@ window.translations = {
     'form.send'          : 'Envoyer',
     'form.sending'       : 'Envoi en cours...',
     'form.success'       : 'Message envoyé ! Je vous répondrai dans les plus brefs délais.',
-    'form.error'         : 'Erreur lors de l\'envoi. Contactez-moi directement par email.',
+    'form.error'         : 'Erreur lors de l\'envoi. Contactez-moi sur LinkedIn.',
     'copy.ok'            : 'Copié !',
 
     /* --- FOOTER --- */
@@ -179,7 +177,6 @@ window.translations = {
 
     /* --- INDEX --- */
     'hero.badge'      : 'Available for apprenticeship - September 2025',
-    'hero.cv'         : 'Download my CV',
     'hero.projects'   : 'View my projects',
     'hero.description': 'Currently in my 4th year of engineering school, I am actively looking for an <strong>apprenticeship</strong>. With a keen interest in cybersecurity and networking challenges, I am determined to contribute to the security of your projects.',
     'typewriter.0'    : 'Computer Science & Cybersecurity Engineering Student',
@@ -295,7 +292,6 @@ window.translations = {
     'contact.title'      : 'Contact Me',
     'contact.sub'        : 'I am available for any apprenticeship opportunity or to discuss my projects and skills.',
     'contact.info'       : 'Information',
-    'contact.phone'      : 'Phone',
     'contact.location'   : 'Location',
     'contact.social'     : 'Professional Networks',
     'contact.social.sub' : 'Find me on LinkedIn and check out my projects on GitHub.',
@@ -312,7 +308,7 @@ window.translations = {
     'form.send'          : 'Send',
     'form.sending'       : 'Sending...',
     'form.success'       : 'Message sent! I will reply as soon as possible.',
-    'form.error'         : 'Error sending message. Contact me directly by email.',
+    'form.error'         : 'Error sending message. Contact me on LinkedIn.',
     'copy.ok'            : 'Copied!',
 
     /* --- FOOTER --- */
